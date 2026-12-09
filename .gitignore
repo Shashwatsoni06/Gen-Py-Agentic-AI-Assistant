@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated images
+generated_image.jpg
+generated_image.png
+test_image.jpg
+
+# IDE settings
+.vscode/
